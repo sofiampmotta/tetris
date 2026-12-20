@@ -1,5 +1,6 @@
 #pragma once
 #include "tetromino.hpp"
+#include <queue>
 #include <random>
 
 class Randomizer {
@@ -24,4 +25,7 @@ class ClassicRandomizer : public Randomizer {
 class GuidelineRandomizer : public Randomizer {
   public:
     Tetromino next() override;
+  private:
+    std::queue<Tetromino> bag_;
+    void fillBag();
 };
