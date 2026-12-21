@@ -4,7 +4,7 @@
  - [ ] Randomizer algorithms
     - [x] Classic randomizer
     - [x] Guideline randomizer
-    - [ ] TGM-Style randomizer
+    - [x] TGM-Style randomizer
  - [ ] Game State
     - [ ] Board
     - [ ] Tetraminoes (physical)

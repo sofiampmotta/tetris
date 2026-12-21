@@ -1,3 +1,5 @@
 #pragma once
-#define ROWS 20
-#define COLS 10
+#include <cstddef>
+
+inline constexpr std::size_t Rows = 20;
+inline constexpr std::size_t Cols = 10;
