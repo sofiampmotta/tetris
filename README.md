@@ -1,15 +1,19 @@
 # C++ tetris clone cuz i hate myself and need to learn OOP
 
 ## WIP:
- - [ ] Randomizer algorithms
-    - [x] Classic randomizer
+ - [x] Randomizer algorithms
+    - [x] Classic(NES) randomizer
     - [x] Guideline randomizer
     - [x] TGM-Style randomizer
  - [ ] Game State
     - [ ] Board
-    - [ ] Tetraminoes (physical)
-    - [ ] Rotation
+    - [x] Tetraminoes
+    - [x] Rotation
+    - [ ] Collision/Wall kick
     - [ ] Movement/Gravity
     - [ ] Line Clearing
     - [ ] Game Over
- - [ ] Simple terminal rendering
+ - [ ] Rendering
+     - [ ] Simple terminal rendering
+     - [ ] Raylib
+
