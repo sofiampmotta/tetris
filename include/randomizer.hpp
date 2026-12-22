@@ -31,6 +31,8 @@ private:
 class ClassicRandomizer : public Randomizer {
 public:
   Tetromino next() override;
+private:
+  size_t prevIndex_{7};
 };
 
 class GuidelineRandomizer : public Randomizer {
